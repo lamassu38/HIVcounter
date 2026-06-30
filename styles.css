@@ -1,0 +1,42 @@
+body {
+    font-family: sans-serif;
+    margin:0;
+    text-align: center;
+    background-image: url("images/coverimage.jpg");
+    background-size: cover;
+    height: 100vh;
+}
+
+h1{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+h2{
+    margin-top: 0px;
+    margin-bottom: 10px;
+    font-size: 50px;
+}
+
+button{
+    border-radius: 5px;
+    padding: 10px 0px;
+    cursor: pointer;
+    border: 1px solid black;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+}
+
+#count-W019 {
+    background: palevioletred;
+}
+
+#count-M019 {
+    background: #2C2891;
+}
+
+#save-btn {
+    background: #1C7947;
+}
